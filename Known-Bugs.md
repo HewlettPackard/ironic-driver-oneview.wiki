@@ -12,7 +12,7 @@ Instructions:
 * download stable/newton Ironic code: 
   * `git clone -b stable/newton git://git.openstack.org/openstack/ironic`
 * apply the newton_01.diff patch:
-  * `git apply ../a235377.diff`
+  * `git apply ../newton_01.diff`
 * install patched ironic: 
   * `python setup.py install`
 * restart conductor service: 
@@ -23,3 +23,25 @@ Last tested on stable/newton code at commit: [58a41817fde4088cbf4a51991ed71663f8
 First detected [here](https://bugs.launchpad.net/ironic/+bug/1503855).
 
 Attempt to submit code to Ironic: https://review.openstack.org/#/c/397846/
+
+### OneView drivers fail to deallocate node which failed during allocation
+
+The error happens when trying to deallocate a machine in OneView that wasn't previously allocated due any fail while applying the Server Profile to the machine in OneView.
+
+Link to patch code:
+
+Instructions:
+* download stable/newton Ironic code: 
+  * `git clone -b stable/newton git://git.openstack.org/openstack/ironic`
+* apply the newton_02.diff patch:
+  * `git apply ../newton_02.diff`
+* install patched ironic: 
+  * `python setup.py install`
+* restart conductor service: 
+  * `service ironic-conductor restart`
+
+Last tested on stable/newton code at commit: [58a41817fde4088cbf4a51991ed71663f86348fb](https://git.openstack.org/cgit/openstack/ironic/commit/?h=stable/newton&id=58a41817fde4088cbf4a51991ed71663f86348fb)
+
+First detected [here](https://bugs.launchpad.net/ironic/+bug/1657892).
+
+Attempt to submit code to Ironic [here](https://review.openstack.org/#/c/459415/).
