@@ -1,6 +1,10 @@
-# Known bugs
+# Summary
+
+Here we list bug fixes that did not make it to stable branches during development cycle. 
 
 ## OpenStack Newton
+
+As OpenStack Newton reached legacy phase, it is not possible to submit bug fixes except for security purpose. We compiled below a list of available bug fixes to be manually applied.
 
 ### agent_pxe_oneview does not work
 
